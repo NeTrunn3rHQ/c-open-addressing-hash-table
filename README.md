@@ -186,5 +186,6 @@ The test suite covers:
 - Repeated automatic growth and preservation of all stored key/value pairs.
 - Tombstone removal during rehashing.
 - Invalid arguments and status reporting.
-
+- Deterministic model-based testing with 12,000 operations against a
+  reference model using a fixed random seed.
 
